@@ -131,3 +131,47 @@ fecha_captura,fecha_datos,distrito_id,distrito_codigo,distrito_nombre,producto_g
 2026-12-16 21:30:16,2026-12-16,6,PSZ,Zona Comercial Puerto Suarez,Gasolina,61500.0,61500.0,0.0
 2026-12-16 21:30:16,2026-12-16,8,SJC,Zona Comercial San Jose de Chiquitos,Diesel,75000.0,15000.0,0.0
 2026-12-16 21:30:16,2026-12-16,8,SJC,Zona Comercial San Jose de Chiquitos,Gasolina,95000.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,11,AMZ,Amazonico,Diesel,104000.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,11,AMZ,Amazonico,Gasolina,99000.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,17,BER,Bermejo,Diesel,0.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,17,BER,Bermejo,Gasolina,8000.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,20,CHU,Chuquisaca,Diesel,0.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,20,CHU,Chuquisaca,Gasolina,146000.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,10,COB,Cobija,Diesel,0.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,10,COB,Cobija,Gasolina,0.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,19,CEN,Cochabamba,Diesel,982000.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,19,CEN,Cochabamba,Gasolina,933000.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,5,LPZ,Distrito Comercial La Paz,Diesel,12500.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,5,LPZ,Distrito Comercial La Paz,Gasolina,1488500.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,12,GUA,Guayaramerin,Diesel,0.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,12,GUA,Guayaramerin,Gasolina,38000.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,25,MON,Monteagudo,Diesel,0.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,25,MON,Monteagudo,Gasolina,0.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,9,ORU,Oruro,Diesel,90000.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,9,ORU,Oruro,Gasolina,129000.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,22,POT,Potosi,Diesel,0.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,22,POT,Potosi,Gasolina,45000.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,26,PVR,Puerto Villarroel,Diesel,0.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,26,PVR,Puerto Villarroel,Gasolina,3000.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,4,SCZ,Santa Cruz,Diesel,124700.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,4,SCZ,Santa Cruz,Gasolina,2600300.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,14,TAR,Tarija,Diesel,139500.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,14,TAR,Tarija,Gasolina,203500.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,13,TRI,Trinidad,Diesel,100000.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,13,TRI,Trinidad,Gasolina,140000.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,24,TUP,Tupiza,Diesel,10000.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,24,TUP,Tupiza,Gasolina,10000.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,23,UYU,Uyuni,Diesel,55000.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,23,UYU,Uyuni,Gasolina,43000.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,18,VLM,Villamontes,Diesel,0.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,18,VLM,Villamontes,Gasolina,28000.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,16,VLZ,Villazon,Diesel,0.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,16,VLZ,Villazon,Gasolina,0.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,15,YAC,Yacuiba,Diesel,0.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,15,YAC,Yacuiba,Gasolina,0.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,7,CAM,Zona Comercial Camiri,Diesel,25000.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,7,CAM,Zona Comercial Camiri,Gasolina,43000.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,6,PSZ,Zona Comercial Puerto Suarez,Diesel,0.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,6,PSZ,Zona Comercial Puerto Suarez,Gasolina,72000.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,8,SJC,Zona Comercial San Jose de Chiquitos,Diesel,0.0,0.0,0.0
+2026-12-17 04:38:15,2026-12-17,8,SJC,Zona Comercial San Jose de Chiquitos,Gasolina,0.0,0.0,0.0
