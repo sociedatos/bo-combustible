@@ -1,0 +1,19 @@
+fecha_captura,fecha_datos,distrito_id,distrito_codigo,distrito_nombre,producto_general,litros_programados,litros_despachados,litros_pendientes_confirmacion
+2026-12-21 01:54:22,2026-12-21,20,CHU,Chuquisaca,Diesel,0.0,0.0,0.0
+2026-12-21 01:54:22,2026-12-21,20,CHU,Chuquisaca,Gasolina,294200.0,0.0,0.0
+2026-12-21 01:54:22,2026-12-21,19,CEN,Cochabamba,Diesel,1036000.0,0.0,0.0
+2026-12-21 01:54:22,2026-12-21,19,CEN,Cochabamba,Gasolina,1302000.0,0.0,0.0
+2026-12-21 01:54:22,2026-12-21,5,LPZ,Distrito Comercial La Paz,Diesel,0.0,0.0,0.0
+2026-12-21 01:54:22,2026-12-21,5,LPZ,Distrito Comercial La Paz,Gasolina,2136000.0,0.0,0.0
+2026-12-21 01:54:22,2026-12-21,12,GUA,Guayaramerin,Diesel,5000.0,0.0,0.0
+2026-12-21 01:54:22,2026-12-21,12,GUA,Guayaramerin,Gasolina,40000.0,0.0,0.0
+2026-12-21 01:54:22,2026-12-21,9,ORU,Oruro,Diesel,390000.0,0.0,0.0
+2026-12-21 01:54:22,2026-12-21,9,ORU,Oruro,Gasolina,415500.0,0.0,0.0
+2026-12-21 01:54:22,2026-12-21,22,POT,Potosi,Diesel,20000.0,0.0,0.0
+2026-12-21 01:54:22,2026-12-21,22,POT,Potosi,Gasolina,75000.0,0.0,0.0
+2026-12-21 01:54:22,2026-12-21,26,PVR,Puerto Villarroel,Diesel,93500.0,0.0,0.0
+2026-12-21 01:54:22,2026-12-21,26,PVR,Puerto Villarroel,Gasolina,142000.0,0.0,0.0
+2026-12-21 01:54:22,2026-12-21,4,SCZ,Santa Cruz,Diesel,149000.0,0.0,0.0
+2026-12-21 01:54:22,2026-12-21,4,SCZ,Santa Cruz,Gasolina,2665900.0,0.0,0.0
+2026-12-21 01:54:22,2026-12-21,14,TAR,Tarija,Diesel,135000.0,0.0,0.0
+2026-12-21 01:54:22,2026-12-21,14,TAR,Tarija,Gasolina,170000.0,0.0,0.0
