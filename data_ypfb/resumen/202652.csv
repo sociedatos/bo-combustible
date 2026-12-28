@@ -1,0 +1,15 @@
+fecha_captura,fecha_datos,distrito_id,distrito_codigo,distrito_nombre,producto_general,litros_programados,litros_despachados,litros_pendientes_confirmacion
+2026-12-28 05:58:23,2026-12-28,20,CHU,Chuquisaca,Diesel,0.0,0.0,0.0
+2026-12-28 05:58:23,2026-12-28,20,CHU,Chuquisaca,Gasolina,108000.0,0.0,0.0
+2026-12-28 05:58:23,2026-12-28,19,CEN,Cochabamba,Diesel,1040000.0,0.0,0.0
+2026-12-28 05:58:23,2026-12-28,19,CEN,Cochabamba,Gasolina,1034000.0,0.0,0.0
+2026-12-28 05:58:23,2026-12-28,5,LPZ,Distrito Comercial La Paz,Diesel,0.0,0.0,0.0
+2026-12-28 05:58:23,2026-12-28,5,LPZ,Distrito Comercial La Paz,Gasolina,2112000.0,0.0,0.0
+2026-12-28 05:58:23,2026-12-28,9,ORU,Oruro,Diesel,494000.0,0.0,0.0
+2026-12-28 05:58:23,2026-12-28,9,ORU,Oruro,Gasolina,528000.0,0.0,0.0
+2026-12-28 05:58:23,2026-12-28,4,SCZ,Santa Cruz,Diesel,100000.0,0.0,0.0
+2026-12-28 05:58:23,2026-12-28,4,SCZ,Santa Cruz,Gasolina,2810000.0,0.0,0.0
+2026-12-28 05:58:23,2026-12-28,14,TAR,Tarija,Diesel,152500.0,0.0,0.0
+2026-12-28 05:58:23,2026-12-28,14,TAR,Tarija,Gasolina,169500.0,0.0,0.0
+2026-12-28 05:58:23,2026-12-28,7,CAM,Zona Comercial Camiri,Diesel,25000.0,0.0,0.0
+2026-12-28 05:58:23,2026-12-28,7,CAM,Zona Comercial Camiri,Gasolina,35000.0,0.0,0.0
