@@ -41,3 +41,33 @@ fecha_captura,fecha_datos,distrito_id,distrito_codigo,distrito_nombre,producto_g
 2027-01-01 21:18:32,2027-01-01,7,CAM,Zona Comercial Camiri,Gasolina,0.0,0.0,0.0
 2027-01-01 21:18:32,2027-01-01,6,PSZ,Zona Comercial Puerto Suarez,Diesel,0.0,0.0,0.0
 2027-01-01 21:18:32,2027-01-01,6,PSZ,Zona Comercial Puerto Suarez,Gasolina,0.0,0.0,0.0
+2027-01-02 03:56:07,2027-01-02,11,AMZ,Amazonico,Diesel,159000.0,0.0,0.0
+2027-01-02 03:56:07,2027-01-02,11,AMZ,Amazonico,Gasolina,189000.0,0.0,0.0
+2027-01-02 03:56:07,2027-01-02,17,BER,Bermejo,Diesel,0.0,0.0,0.0
+2027-01-02 03:56:07,2027-01-02,17,BER,Bermejo,Gasolina,0.0,0.0,0.0
+2027-01-02 03:56:07,2027-01-02,20,CHU,Chuquisaca,Diesel,131000.0,0.0,0.0
+2027-01-02 03:56:07,2027-01-02,20,CHU,Chuquisaca,Gasolina,276000.0,0.0,0.0
+2027-01-02 03:56:07,2027-01-02,19,CEN,Cochabamba,Diesel,1135000.0,0.0,0.0
+2027-01-02 03:56:07,2027-01-02,19,CEN,Cochabamba,Gasolina,1424000.0,0.0,0.0
+2027-01-02 03:56:07,2027-01-02,5,LPZ,Distrito Comercial La Paz,Diesel,0.0,0.0,0.0
+2027-01-02 03:56:07,2027-01-02,5,LPZ,Distrito Comercial La Paz,Gasolina,205000.0,0.0,0.0
+2027-01-02 03:56:07,2027-01-02,12,GUA,Guayaramerin,Diesel,0.0,0.0,0.0
+2027-01-02 03:56:07,2027-01-02,12,GUA,Guayaramerin,Gasolina,68000.0,0.0,0.0
+2027-01-02 03:56:07,2027-01-02,9,ORU,Oruro,Diesel,432500.0,0.0,0.0
+2027-01-02 03:56:07,2027-01-02,9,ORU,Oruro,Gasolina,189500.0,0.0,0.0
+2027-01-02 03:56:07,2027-01-02,22,POT,Potosi,Diesel,210000.0,0.0,0.0
+2027-01-02 03:56:07,2027-01-02,22,POT,Potosi,Gasolina,360000.0,0.0,0.0
+2027-01-02 03:56:07,2027-01-02,26,PVR,Puerto Villarroel,Diesel,106000.0,0.0,0.0
+2027-01-02 03:56:07,2027-01-02,26,PVR,Puerto Villarroel,Gasolina,165400.0,0.0,0.0
+2027-01-02 03:56:07,2027-01-02,4,SCZ,Santa Cruz,Diesel,85000.0,0.0,0.0
+2027-01-02 03:56:07,2027-01-02,4,SCZ,Santa Cruz,Gasolina,2939000.0,0.0,0.0
+2027-01-02 03:56:07,2027-01-02,14,TAR,Tarija,Diesel,162000.0,0.0,0.0
+2027-01-02 03:56:07,2027-01-02,14,TAR,Tarija,Gasolina,217000.0,0.0,0.0
+2027-01-02 03:56:07,2027-01-02,13,TRI,Trinidad,Diesel,80000.0,0.0,0.0
+2027-01-02 03:56:07,2027-01-02,13,TRI,Trinidad,Gasolina,176500.0,0.0,0.0
+2027-01-02 03:56:07,2027-01-02,24,TUP,Tupiza,Diesel,0.0,0.0,0.0
+2027-01-02 03:56:07,2027-01-02,24,TUP,Tupiza,Gasolina,0.0,0.0,0.0
+2027-01-02 03:56:07,2027-01-02,15,YAC,Yacuiba,Diesel,0.0,0.0,0.0
+2027-01-02 03:56:07,2027-01-02,15,YAC,Yacuiba,Gasolina,0.0,0.0,0.0
+2027-01-02 03:56:07,2027-01-02,7,CAM,Zona Comercial Camiri,Diesel,75000.0,0.0,0.0
+2027-01-02 03:56:07,2027-01-02,7,CAM,Zona Comercial Camiri,Gasolina,60000.0,0.0,0.0
